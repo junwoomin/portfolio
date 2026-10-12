@@ -1,6 +1,6 @@
 # Autonomous Driving and Robotics Portfolio
 
-[한국어](README_ko.md)
+[한국어](docs/README_ko.md)
 
 Woo min Jun's project archive covering real-vehicle integration, perception, CARLA driving research, robotics, and drone simulation.
 
