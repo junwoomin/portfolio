@@ -23,6 +23,8 @@
 
 ## 연구 글
 
+[출판 논문 전체 목록과 저자 순서](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md)
+
 - **자율주행 자동차를 위한 종단간 학습 기술 중심의 기술 동향**: 공동 저자, 2024년 11월, 제49권 제11호. [DOI](https://doi.org/10.7840/kics.2024.49.11.1614)
 - **CARLA 시뮬레이터에서 자율주행을 위한 심층강화학습 성능 비교**: DDPG, SAC, TD3, PPO, TQC 비교 연구 원고.
 
