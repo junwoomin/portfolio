@@ -23,6 +23,8 @@ Woo min Jun's project archive covering real-vehicle integration, perception, CAR
 
 ## Research writing
 
+[Published papers and author order](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md)
+
 - **Research Trends Focused on End-to-End Learning Technologies for Autonomous Vehicles**: coauthored journal article, November 2024, Vol. 49, No. 11. [DOI](https://doi.org/10.7840/kics.2024.49.11.1614)
 - **Performance Comparison of Deep Reinforcement Learning Algorithms for Autonomous Driving in CARLA Simulators**: research manuscript comparing DDPG, SAC, TD3, PPO, and TQC.
 
