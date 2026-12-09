@@ -33,6 +33,8 @@ Woo min Jun's project archive covering real-vehicle integration, perception, CAR
 **First Generative AI Learning Methods Competition · Bronze Award**  
 October 30, 2024 · Dong Seoul University · Individual entry on GAN-based style transfer. [University results](https://ctl.du.ac.kr/ko/community/review/view/196)
 
+<a href="assets/generative-ai-learning-bronze-2024.webp"><img src="assets/generative-ai-learning-bronze-2024.webp" alt="2024 competition results showing the individual bronze award for GAN-based style transfer" width="360"></a>
+
 **Connected Mobility Autonomous Driving Competition · Special Award**  
 December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,000.
 
@@ -40,6 +42,8 @@ December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,00
 
 **Dong Seoul University Autonomous Driving Competition · Gold Award**  
 November 24, 2022 · Held under the university’s specialization program for emerging industries.
+
+<a href="assets/autonomous-driving-gold-2022.webp"><img src="assets/autonomous-driving-gold-2022.webp" alt="Gold award ceremony at Dong Seoul University’s 2022 autonomous driving competition" width="480"></a>
 
 ## Research writing
 
