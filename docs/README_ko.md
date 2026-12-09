@@ -49,7 +49,7 @@
 
 [출판 논문 전체 목록과 저자 순서](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md)
 
-IEEE ICCE에서 논문 8편이 발표됐고, 전우민이 2025년 3편과 2024년 3편을 직접 구두 발표했습니다. [발표 논문과 발표자 구분](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md#icce-presentations)
+IEEE ICCE 발표 9건 중 전우민이 BEV 변환 연구를 포함해 6건을 직접 구두 발표했습니다(2025년 3건, 2024년 3건). 전체 발표 중 논문집 게재가 확인된 논문은 8편입니다. [ICCE 발표 목록과 논문집 게재 현황](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md#icce-presentations)
 
 - **자율주행 자동차를 위한 종단간 학습 기술 중심의 기술 동향**: 제3저자(3/4), 2024년 11월, 제49권 제11호. [DOI](https://doi.org/10.7840/kics.2024.49.11.1614)
 - **CARLA 시뮬레이터에서 자율주행을 위한 심층강화학습 성능 비교**: DDPG, SAC, TD3, PPO, TQC 비교 연구 원고.

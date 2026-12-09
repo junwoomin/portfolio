@@ -49,7 +49,7 @@ November 24, 2022 · Held under the university’s specialization program for em
 
 [Published papers and author order](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md)
 
-All 8 IEEE ICCE papers were presented at the conference. Woomin Jun gave 6 oral presentations (3 in 2025 and 3 in 2024). [ICCE papers by presenter](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md#icce-presentations)
+Woomin Jun gave 6 of the 9 IEEE ICCE presentations (3 in 2025 and 3 in 2024), including the BEV transformation talk. Eight of the works have confirmed proceedings publications. [ICCE presentations and publication status](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md#icce-presentations)
 
 - **Research Trends Focused on End-to-End Learning Technologies for Autonomous Vehicles**: third author (3/4), November 2024, Vol. 49, No. 11. [DOI](https://doi.org/10.7840/kics.2024.49.11.1614)
 - **Performance Comparison of Deep Reinforcement Learning Algorithms for Autonomous Driving in CARLA Simulators**: research manuscript comparing DDPG, SAC, TD3, PPO, and TQC.
