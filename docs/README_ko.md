@@ -21,6 +21,13 @@
 | AirSim 다중 드론 제어 | 2025 | Python으로 여러 드론 제어 | [데모](https://youtu.be/yvPjAFwAV1I) |
 | AirSim·PX4·QGroundControl | 2025 | 드론 경로 계획 및 루트 이동 실험 | [데모](https://youtu.be/-G0ETnGmNgc) |
 
+## 경진대회 수상
+
+**커넥티드 모빌리티 자율주행 경진대회 특별상**  
+2023년 12월 1일 · 동서울대학교 로버팀 · 팀 상금 20만 원.
+
+![시상식에서 ‘특별상 · 위고로보틱스상’ 표지판을 든 로버팀](../assets/connected-mobility-special-award.webp)
+
 ## 연구 글
 
 [출판 논문 전체 목록과 저자 순서](https://github.com/junwoomin/junwoomin/blob/main/docs/publications.md)
