@@ -21,6 +21,13 @@ Woo min Jun's project archive covering real-vehicle integration, perception, CAR
 | AirSim multi-drone control | 2025 | Controlled multiple drones using Python in AirSim. | [Demo](https://youtu.be/yvPjAFwAV1I) |
 | AirSim, PX4, and QGroundControl | 2025 | Planned drone routes and executed route-following experiments. | [Demo](https://youtu.be/-G0ETnGmNgc) |
 
+## Associate degree
+
+**Dong Seoul University · Associate Degree in Engineering, Department of Electronic Engineering**
+
+- Second major · Convergence Major in Autonomous Driving Mobility (SPC: Perception, Decision-Making and Control)
+- Additional coursework · AI/Big Data Creative Convergence Track
+
 ## Competition awards
 
 **First Generative AI Learning Methods Competition · Bronze Award**  
