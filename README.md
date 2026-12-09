@@ -21,12 +21,18 @@ Woo min Jun's project archive covering real-vehicle integration, perception, CAR
 | AirSim multi-drone control | 2025 | Controlled multiple drones using Python in AirSim. | [Demo](https://youtu.be/yvPjAFwAV1I) |
 | AirSim, PX4, and QGroundControl | 2025 | Planned drone routes and executed route-following experiments. | [Demo](https://youtu.be/-G0ETnGmNgc) |
 
-## Competition award
+## Competition awards
+
+**First Generative AI Learning Methods Competition · Bronze Award**  
+October 30, 2024 · Dong Seoul University · Individual entry on GAN-based style transfer. [University results](https://ctl.du.ac.kr/ko/community/review/view/196)
 
 **Connected Mobility Autonomous Driving Competition · Special Award**  
 December 1, 2023 · Team Rover, Dong Seoul University · Team prize of ₩200,000.
 
 ![Team Rover at the awards ceremony holding a placard that reads “Special Award — WeGo Robotics Award”](assets/connected-mobility-special-award.webp)
+
+**Dong Seoul University Autonomous Driving Competition · Gold Award**  
+2022 academic year · Held under the university’s specialization program for emerging industries.
 
 ## Research writing
 
